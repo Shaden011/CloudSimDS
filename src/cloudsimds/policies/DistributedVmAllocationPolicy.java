@@ -5,8 +5,8 @@ import java.util.*;
 import org.cloudbus.cloudsim.Host;
 import org.cloudbus.cloudsim.Vm;
 import org.cloudbus.cloudsim.power.PowerVmAllocationPolicyAbstract;
-
 /**
+ * Based on CloudSim 3.0.3.
  * CloudSim adapter for Shaden M. Alismail's CloudSimDS. The host admits a VM and
  * requests consolidation. This adapter dispatches callbacks and records ownership.
  *
