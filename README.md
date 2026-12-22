@@ -6,7 +6,9 @@ CloudSimDS extends CloudSim 3.0.3 to simulate distributed virtual machine (VM) s
 
 The host scheduling interface lets researchers define local admission and migration rules. The included experiments evaluate **LACE**, a locust-inspired policy that consolidates VMs so empty hosts can sleep.
 
-This repository reconstructs the research implementation from the [surviving source code](REVIEW.md) and the MSc thesis. The original final revision, random seeds, and trace selection remain unverified. The [validation results](VALIDATION.md) document runs of this reconstruction.
+This repository reconstructs the research implementation from the [surviving source code](REVIEW.md) and the MSc thesis. The original final revision, random seeds, and trace selection remain unverified.
+
+> **Reproducibility note:** Bug fixes and changes to the simulation setup may lead to differences from the results reported in the associated publications. The [validation results](VALIDATION.md) document runs of this reconstruction.
 
 ## Quick start
 
