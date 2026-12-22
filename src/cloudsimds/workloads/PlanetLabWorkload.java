@@ -10,10 +10,10 @@ import org.cloudbus.cloudsim.UtilizationModel;
 import org.cloudbus.cloudsim.UtilizationModelPlanetLabInMemory;
 
 /**
- * PlanetLab input for Shaden M. Alismail's LACE, Chapter 4, section 4.5.
- *
- * @author Shaden M. Alismail
+ * Based on CloudSim 3.0.3.
+ * Distributed VM scheduling and migration extensions by Shaden M. Alismail.
  */
+
 public final class PlanetLabWorkload {
     public static final int INTERVAL = 300;
     public static final int SAMPLES = 288;
