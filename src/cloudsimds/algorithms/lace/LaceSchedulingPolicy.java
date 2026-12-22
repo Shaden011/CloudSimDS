@@ -49,7 +49,7 @@ public final class LaceSchedulingPolicy implements HostSchedulingPolicy {
     public void schedule(DistributedHost host, CentralizedSystemRegistry csr) {
         // Only eligible HELP hosts have a destination capacity in this snapshot.
         if (csr.free(host) == null) return;
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
+
         // Continue while capacity remains and stop if no VM fits.
         while (csr.free(host).positive()) {
             DistributedHost source = csr.query();
