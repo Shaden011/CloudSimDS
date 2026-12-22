@@ -28,13 +28,12 @@ public final class DistributedDatacenter extends PowerDatacenter {
     @Override
     public void startEntity() {
         super.startEntity();
-        // Force a measurement at the horizon even if the next tick is at 86400.1.
         schedule(getId(), end, END_WINDOW);
     }
 
     @Override
     public void shutdownEntity() {
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
+       
         // Account for the final interval even if the last event is undelivered.
         updateCloudetProcessingWithoutSchedulingFutureEvents();
         super.shutdownEntity();
