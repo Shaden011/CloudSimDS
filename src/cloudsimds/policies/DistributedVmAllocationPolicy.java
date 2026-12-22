@@ -51,7 +51,8 @@ public final class DistributedVmAllocationPolicy extends PowerVmAllocationPolicy
 
     @Override
     public boolean allocateHostForVm(Vm vm, Host host) {
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
+  
+        
         // The parent already calls vmCreate. Commit each VM only once.
         return getHost(vm) == null && super.allocateHostForVm(vm, host);
     }
