@@ -4,12 +4,10 @@ import org.cloudbus.cloudsim.Host;
 import org.cloudbus.cloudsim.Vm;
 
 /**
- * LACE by Shaden M. Alismail, MSc thesis, equations 3.10-3.12.
- * Immutable snapshots keep speculative requests out of CloudSim's live VM tables.
- * Storage is a placement constraint, outside the three-dimensional GMR.
- *
- * @author Shaden M. Alismail
+ * Based on CloudSim 3.0.3.
+ * Distributed VM scheduling and migration extensions by Shaden M. Alismail.
  */
+
 public record ResourceCapacity(double mips, long ram, long bandwidth, long storage) {
     public static final ResourceCapacity ZERO = new ResourceCapacity(0, 0, 0, 0);
 
