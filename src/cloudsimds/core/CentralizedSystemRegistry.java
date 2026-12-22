@@ -5,11 +5,10 @@ import java.util.*;
 import org.cloudbus.cloudsim.Vm;
 
 /**
- * Shaden M. Alismail's Centralized System Registry (CSR), equations 3.9-3.11.
- * A cycle reads a snapshot. Only CloudSim's migration events move live VMs.
- *
- * @author Shaden M. Alismail
+ * Based on CloudSim 3.0.3.
+ * Distributed VM scheduling and migration extensions by Shaden M. Alismail.
  */
+
 public final class CentralizedSystemRegistry {
     private final List<Map<String, Object>> events = new ArrayList<>();
     private final Map<DistributedHost, ResourceCapacity> capacity = new HashMap<>();
