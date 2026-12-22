@@ -1,0 +1,11 @@
+.cache/
+build/
+*.class
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+*.log
+__pycache__/
+.DS_Store

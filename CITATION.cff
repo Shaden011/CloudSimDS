@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+type: software
+title: "CloudSimDS: A CloudSim Extension for Distributed VM Scheduling"
+repository-code: "https://github.com/Shaden011/CloudSimDS"
+authors:
+  - family-names: Alismail
+    given-names: Shaden M.
+message: >-
+  Please cite CloudSimDS when using the software. Record the commit identifier
+  in your experimental setup. For the LACE algorithm, also cite the 2018
+  IEEE Access article listed in the references.
+abstract: >-
+  CloudSimDS extends CloudSim 3.0.3 to simulate distributed virtual machine
+  scheduling with the LACE algorithm. Hosts make local placement and migration
+  decisions using resource information from a centralized registry. Experiments
+  support fixed and dynamic consolidation thresholds and PlanetLab workloads.
+keywords:
+  - CloudSim
+  - LACE
+  - distributed scheduling
+  - virtual machine consolidation
+  - energy efficiency
+  - cloud datacenters
+  - PlanetLab
+references:
+  - type: article
+    title: "LACE: A Locust-Inspired Scheduling Algorithm to Reduce Energy Consumption in Cloud Datacenters"
+    authors:
+      - family-names: Kurdi
+        given-names: Heba A.
+      - family-names: Alismail
+        given-names: Shaden M.
+      - family-names: Hassan
+        given-names: Mohammad Mehedi
+    journal: IEEE Access
+    year: 2018
+    volume: 6
+    start: 35435
+    end: 35448
+    doi: "10.1109/ACCESS.2018.2839028"
+  - type: thesis
+    thesis-type: MSc thesis
+    title: "LACE: Locust-Inspired Scheduling Algorithm to Reduce Consumed Energy in Cloud Datacenters"
+    authors:
+      - family-names: Alismail
+        given-names: Shaden
+    institution:
+      name: Imam Mohammad Ibn Saud Islamic University (IMSIU)
+    year: 2017
+  - type: conference-paper
+    title: "Green Algorithm to Reduce the Energy Consumption in Cloud Computing Data Centres"
+    authors:
+      - family-names: Alismail
+        given-names: Shaden M.
+      - family-names: Kurdi
+        given-names: Heba A.
+    conference:
+      name: 2016 SAI Computing Conference (SAI)
+    publisher:
+      name: IEEE
+    year: 2016
+    month: 7
+    start: 557
+    end: 561
+    doi: "10.1109/SAI.2016.7556035"
