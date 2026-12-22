@@ -20,8 +20,8 @@ public final class PlanetLabWorkload {
     public static final int DAY = INTERVAL * SAMPLES;
 
     public static List<Path> select(Path root, String days, int count) throws IOException {
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
-        // Use the selected dates and never replay a trace to fill a batch.
+
+         // Assign a distinct workload trace to each VM.
         var paths = new LinkedHashSet<Path>();
         for (String day : days.split(",", -1)) {
             if (!day.matches("[0-9]{8}") || !Files.isDirectory(root.resolve(day))) {
