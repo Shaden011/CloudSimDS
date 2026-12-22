@@ -14,10 +14,10 @@ import org.cloudbus.cloudsim.power.PowerVm;
 import static cloudsimds.algorithms.lace.LaceConstants.Threshold.*;
 
 /**
- * Regression checks for Shaden M. Alismail's LACE reconstruction.
- *
- * @author Shaden M. Alismail
+ * Based on CloudSim 3.0.3.
+ * Distributed VM scheduling and migration extensions by Shaden M. Alismail.
  */
+
 public final class DistributedSchedulingTest {
     private static int checked;
 
