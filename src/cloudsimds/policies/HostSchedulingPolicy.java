@@ -5,9 +5,8 @@ import java.util.List;
 import org.cloudbus.cloudsim.Vm;
 
 /**
- * Host callbacks for distributed scheduling.
- *
- * @author Shaden M. Alismail
+ * Based on CloudSim 3.0.3.
+ * Distributed VM scheduling and migration extensions by Shaden M. Alismail.
  */
 public interface HostSchedulingPolicy {
     /** Called after local resource checks. A policy may decline a feasible VM. */
