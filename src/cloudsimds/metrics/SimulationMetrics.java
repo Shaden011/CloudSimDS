@@ -5,11 +5,10 @@ import java.util.List;
 import org.cloudbus.cloudsim.*;
 
 /**
- * Shaden M. Alismail's LACE experiments. Preserve the original SLA
- * weighting (CloudSim power example convention), identified separately from Eq. 4.4.
- *
- * @author Shaden M. Alismail
+ * Based on CloudSim 3.0.3.
+ * Distributed VM scheduling and migration extensions by Shaden M. Alismail.
  */
+
 public final class SimulationMetrics {
     public static double archiveSlaPercent(List<DistributedHost> hosts, List<? extends Vm> vms) {
         double active = 0, violation = 0, demand = 0, migrationLoss = 0;
