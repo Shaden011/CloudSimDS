@@ -14,10 +14,10 @@ import org.cloudbus.cloudsim.power.models.*;
 import org.cloudbus.cloudsim.provisioners.PeProvisionerSimple;
 
 /**
- * Shaden M. Alismail, LACE, Tables 4.1 and 4.2. Seeded reconstruction inputs.
- *
- * @author Shaden M. Alismail
+ * Based on CloudSim 3.0.3.
+ * Distributed VM scheduling and migration extensions by Shaden M. Alismail.
  */
+
 public final class WorkloadGenerator {
     // CloudSim 3.0.3 examples/power/Constants supplies the pairing of MIPS and RAM.
     public record Type(int mips, int ram) {}
