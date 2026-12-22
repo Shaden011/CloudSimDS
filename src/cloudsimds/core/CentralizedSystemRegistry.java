@@ -21,8 +21,7 @@ public final class CentralizedSystemRegistry {
     public CentralizedSystemRegistry(List<DistributedHost> hosts, Predicate<DistributedHost> destination,
                                      Predicate<DistributedHost> source) {
         for (DistributedHost h : hosts) {
-            // Bug fixed by Shaden M. Alismail (2026-12-22).
-            // Only eligible destinations contribute CPU, RAM and bandwidth to the global rule.
+  
             if (destination.test(h)) {
                 ResourceCapacity free = ResourceCapacity.available(h);
                 capacity.put(h, free);
@@ -57,7 +56,7 @@ public final class CentralizedSystemRegistry {
 
     public void reserve(DistributedHost target, DistributedHost source, Vm vm) {
         ResourceCapacity demand = cost(vm);
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
+  
         // Reserve a VM once per cycle without destroying the live allocation.
         if (source != query() || target == source || vm.getHost() != source || !free(target).fits(demand) || !chosen.add(vm)) {
             throw new IllegalStateException("Invalid reservation for " + vm.getUid());
