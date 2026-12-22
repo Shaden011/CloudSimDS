@@ -32,7 +32,8 @@ public final class DistributedHost extends PowerHostUtilizationHistory {
 
     @Override
     public boolean isSuitableForVm(Vm vm) {
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
+  
+        
         // Check all placement constraints before changing host state.
         return !isFailed() && !busy() && ResourceCapacity.available(this)
                 .fits(ResourceCapacity.demand(vm, vm.getCurrentRequestedTotalMips()));
@@ -52,7 +53,7 @@ public final class DistributedHost extends PowerHostUtilizationHistory {
 
     @Override
     public List<Vm> getCompletedVms() {
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
+       
         // A zero CPU sample can occur while a cloudlet is still running.
         List<Vm> done = super.getCompletedVms();
         done.removeIf(vm -> vm.getCloudletScheduler().runningCloudlets() > 0);
@@ -63,8 +64,8 @@ public final class DistributedHost extends PowerHostUtilizationHistory {
     public double updateVmsProcessing(double time) {
         double next = super.updateVmsProcessing(time);
         peak = Math.max(peak, getUtilizationOfCpu());
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
-        // Keep sampling when zero demand prevents a finite finish estimate.
+       
+           // Keep sampling when zero demand prevents a finite finish estimate.
         if (next == Double.MAX_VALUE && active()) return time + sampleInterval;
         return next;
     }
