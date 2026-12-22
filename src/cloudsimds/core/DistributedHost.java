@@ -9,11 +9,10 @@ import org.cloudbus.cloudsim.power.PowerHostUtilizationHistory;
 import org.cloudbus.cloudsim.provisioners.*;
 
 /**
- * Shaden M. Alismail's CloudSimDS host for distributed scheduling.
- * CloudSim maintains VM ownership. A host sleeps when its last VM departs.
- *
- * @author Shaden M. Alismail
+ * Based on CloudSim 3.0.3.
+ * Distributed VM scheduling and migration extensions by Shaden M. Alismail.
  */
+
 public final class DistributedHost extends PowerHostUtilizationHistory {
     private final double sampleInterval;
     private double peak;
