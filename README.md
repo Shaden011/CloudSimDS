@@ -2,7 +2,7 @@
 
 **Shaden M. Alismail** · [Repository](https://github.com/Shaden011/CloudSimDS) · [Citation](CITATION.cff) · [Research publications](#research-publications) · [Validation](VALIDATION.md)
 
-CloudSimDS extends CloudSim 3.0.3 to simulate distributed virtual machine (VM) scheduling in heterogeneous cloud datacenters. Each host makes local decisions about VM placement and migration. A centralized registry maintains the resource information that hosts need to coordinate these decisions.
+CloudSimDS is an open-source extension of CloudSim 3.0.3 for simulating distributed virtual machine (VM) scheduling in heterogeneous cloud datacenters. Each host makes local decisions about VM placement and migration. A centralized registry maintains the resource information that hosts need to coordinate these decisions.
 
 The host scheduling interface lets researchers define local admission and migration rules. The included experiments evaluate **LACE**, a locust-inspired policy that consolidates VMs so empty hosts can sleep.
 
@@ -97,6 +97,12 @@ The research behind CloudSimDS spans two papers and an MSc thesis. The conferenc
 ## How to cite
 
 If you use CloudSimDS, cite the software using [CITATION.cff](CITATION.cff) and record the commit identifier for the version you ran. If you use the LACE algorithm, also cite the 2018 journal article. For reproducibility, report the CT mode, host and VM counts, seed, and ordered trace dates.
+
+## License
+
+CloudSimDS is licensed under the [GNU General Public License, version 3 only](LICENSE) (`GPL-3.0-only`). This license covers the original CloudSimDS source code, tests, build script and accompanying documentation. The software is provided without warranty, to the extent permitted by law.
+
+See [Third-party notices](THIRD_PARTY_NOTICES.md) for CloudSim, Apache Commons Math and the PlanetLab traces. The research citations above are requests for academic attribution.
 
 ## Dependencies and acknowledgments
 

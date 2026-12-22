@@ -1,5 +1,6 @@
 cff-version: 1.2.0
 type: software
+license: GPL-3.0-only
 title: "CloudSimDS: A CloudSim Extension for Distributed VM Scheduling"
 repository-code: "https://github.com/Shaden011/CloudSimDS"
 authors:
