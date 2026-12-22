@@ -61,8 +61,8 @@ public final class WorkloadGenerator {
 
     public static List<Pe> randomCores(Random generator) {
         int count = 2 * (1 + generator.nextInt(3));
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
-        // Keep every core within the inclusive 100 to 1000 MIPS range.
+        
+            // Keep every core within the inclusive 100 to 1000 MIPS range.
         return cores(generator.ints(count, 100, 1001).toArray());
     }
 }
