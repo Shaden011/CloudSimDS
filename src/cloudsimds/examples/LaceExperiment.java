@@ -35,8 +35,8 @@ public final class LaceExperiment {
         CloudSim.init(1, Calendar.getInstance(), false);
         var policy = new DistributedVmAllocationPolicy(hosts, new LaceSchedulingPolicy(threshold));
         var dc = new DistributedDatacenter(hosts, policy, seconds, PlanetLabWorkload.INTERVAL);
-        // Bug fixed by Shaden M. Alismail (2026-12-22).
-        // Allow later requests to run after a rejected VM creation.
+        
+            // Allow later requests to run after a rejected VM creation.
         var broker = new DatacenterBroker("LACE-broker");
         List<PowerVm> vms = new ArrayList<>();
         List<Cloudlet> tasks = new ArrayList<>();
