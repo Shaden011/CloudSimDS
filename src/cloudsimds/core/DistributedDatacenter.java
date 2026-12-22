@@ -7,10 +7,10 @@ import org.cloudbus.cloudsim.core.SimEvent;
 import org.cloudbus.cloudsim.power.PowerDatacenter;
 
 /**
- * Event and measurement adapter for Shaden M. Alismail's CloudSimDS.
- *
- * @author Shaden M. Alismail
+ * Based on CloudSim 3.0.3.
+ * Distributed VM scheduling and migration extensions by Shaden M. Alismail.
  */
+
 public final class DistributedDatacenter extends PowerDatacenter {
     private static final int END_WINDOW = 91001;
     private final double end;
